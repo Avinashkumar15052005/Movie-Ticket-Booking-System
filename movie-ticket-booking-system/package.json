@@ -1,0 +1,21 @@
+{
+  "name": "movie-ticket-booking-system",
+  "version": "1.0.0",
+  "description": "Movie Ticket Booking System (MTBS) — Static Web App built from SRS v1.0, ready for GitHub Pages deployment.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "start": "npx serve ."
+  },
+  "keywords": [
+    "movie-ticket-booking",
+    "mtbs",
+    "srs",
+    "github-pages"
+  ],
+  "author": "Avinash Kumar / TMSL",
+  "license": "MIT",
+  "devDependencies": {
+    "qrcode-generator": "^2.0.4"
+  }
+}

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MTBS — Movie Ticket Booking System</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div id="app-shell">
+    <header class="site-header" id="site-header"></header>
+    <div id="toast-container" class="toast-container" aria-live="polite"></div>
+    <main id="main-content" class="main-content container"></main>
+    <footer class="site-footer" id="site-footer">
+      <div class="container footer-inner">
+        <div>
+          <strong>MTBS — Movie Ticket Booking System</strong>
+          <span class="footer-sub">Transparent pricing • ₹0 Convenience Fee • Online &amp; Counter Cash Payments</span>
+        </div>
+        <div class="footer-links">
+          <a href="#/movies">Browse Movies</a>
+          <a href="#/my-bookings">My Bookings</a>
+          <a href="#/emails">Email Outbox</a>
+          <a href="#/admin">Admin Portal</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <div id="modal-backdrop" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+    <div id="modal-box" class="modal-box"></div>
+  </div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
